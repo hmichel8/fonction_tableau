@@ -10,6 +10,7 @@ float somme() {
     for(i = 0; i <= 9; i++) {
         S = S + T[i];
     }
+
     return S;
 }
 
@@ -19,6 +20,7 @@ float produit() {
     for(i = 0; i <= 9; i++) {
         P = P * T[i];
     }
+
     return P;
 }
 
@@ -26,6 +28,7 @@ float moyenne() {
     float S, M;
     S = somme();
     M = S / 10;
+
     return M;
 }
 
